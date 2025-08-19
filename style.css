@@ -1,0 +1,71 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #e0f2f1;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.calculator {
+  background: #000000; /* Black calculator box only */
+  border-radius: 16px;
+  padding: 25px;
+  width: 520px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.display {
+  background: #ffffff;
+  color: #000000;
+  font-size: 28px;
+  padding: 14px;
+  border-radius: 8px;
+  text-align: right;
+  margin-bottom: 6px;
+}
+
+.live-answer {
+  color: #00e676;
+  font-size: 20px;
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #00e676;
+  margin: 10px 0 8px;
+  font-size: 18px;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 14px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #333333;
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #444444;
+}
+
+.btn-accent {
+  background: #00e676;
+  color: #000000;
+}
+
+.btn-clear {
+  background: #e53935;
+  color: #ffffff;
+}
